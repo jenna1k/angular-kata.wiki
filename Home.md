@@ -21,4 +21,12 @@ ng generate component movie/home
 // home.component.ts & search & item
 @Component({
   selector: 'movie-home&search&item', ...})
+
+// add akita
+ng add @datorama/akita
+// update angular.json at schematics
+ "schematics": {
+        "@datorama/akita:component": {
+          "style": "scss"
+        }
 ```
