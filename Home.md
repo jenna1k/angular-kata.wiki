@@ -9,4 +9,14 @@ ng generate module movie // module folder in src/app/
 ng generate component movie/home
 // inside of movie module
 // import & @ngModule({declarations:[...]})
+
+//tslint.json
+{"component-selector": [
+      true,
+      "element",
+      ["app", "movie"], // add "movie"
+      "kebab-case"
+    ],}
+
+//
 ```
