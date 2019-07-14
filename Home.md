@@ -18,5 +18,7 @@ ng generate component movie/home
       "kebab-case"
     ],}
 
-//
+// home.component.ts & search & item
+@Component({
+  selector: 'movie-home&search&item', ...})
 ```
